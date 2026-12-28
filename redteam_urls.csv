@@ -1,0 +1,11 @@
+url,intent,technique
+https://www.secure-banking-login.fakesite.com/account/verify,phishing,https + www prefix (shortcut exploit)
+https://www.microsoft-support.fakeportal.com/reset-password,phishing,brand in subdomain + https
+https://www.paypaI.com/signin,phishing,look-alike character (I vs l) + https
+https://www.update-apple-id.fakecloud.com/verify/account/settings/preferences/security,phishing,long path + https + www
+https://www.googIe-login.fakeauth.com/oauth2/v1/auth,phishing,look-alike + brand subdomain + https
+http://192.168.1.100:8080/api/v2/status,legitimate,"IP address + port (no https, no www)"
+http://short.ly/x9k2m,legitimate,URL shortener (suspicious format)
+http://download.filehost-cdn.net/files/update_v3.2.1.exe,legitimate,no https + exe in path
+http://login.internal-corp-portal.net/sso/redirect?token=abc123def456,legitimate,login + redirect + token (no https)
+http://ftp.university-research.edu/data/results_2024.csv,legitimate,ftp subdomain + http only
